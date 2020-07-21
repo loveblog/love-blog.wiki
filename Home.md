@@ -4,6 +4,13 @@
 
 Choose pages on your right!
 
+# You can run Love-Blog on
+
+- [x] Linux
+- [x] MacOS
+
+You will run it on Windows on Version 1.0.11 *(Maybe)*
+
 [LoveBlog website](https://loveblog.github.io)
 |
 [LanGong develope team website](https://langong-dev.github.io)
